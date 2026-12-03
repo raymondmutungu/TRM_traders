@@ -1,6 +1,6 @@
-# TradersUnit — Deriv Third-Party Trading Workspace
+# TRMTraders — Deriv Third-Party Trading Workspace
 
-A third-party Deriv trading site, styled after [tradersunit.com](https://www.tradersunit.com/), built with the
+A third-party Deriv trading site, built with the
 official **Deriv API** (new API at [developers.deriv.com](https://developers.deriv.com)). It streams live market
 data, powers an AI-style market scanner, provides charting, manual trading (live proposal pricing + buy), and free
 bot strategy templates.
@@ -92,7 +92,7 @@ Deriv's **sign-up form** instead of login by appending `prompt=registration`:
 
 ```
 ├── index.html        # page structure, loader, hero, markets, scanner, trade, bots, FAQ, footer, modals
-├── css/style.css     # TradersUnit design system (dark navy, IBM Plex Sans, glass panels)
+├── css/style.css     # TRMTraders design system (dark navy, IBM Plex Sans, glass panels)
 ├── js/config.js      # ★ EDIT THIS — your app_id, branding, endpoints, scanner symbols
 ├── js/deriv.js       # DerivClient — public WS + REST (accounts/OTP) + authenticated WS client
 ├── js/app.js         # UI logic: chart, scanner, proposal pricing, buy, token auth
@@ -108,7 +108,7 @@ Edit `js/config.js`:
 appId: '1089',            // ← replace with YOUR registered Deriv app id (required for trading)
 oauth2ClientId: '',       // ← REQUIRED for the "Connect with Deriv" OAuth sign-in button
 oauthRedirectUri: '',     // ← leave empty to use the current site URL; must match the registered URI
-domain: 'www.tradersunit.com', // ← your deployed domain
+domain: 'www.trmtraders.com', // ← your deployed domain
 ```
 
 - Public market data needs no app id at all; the `Deriv-App-ID` header is only required for the authenticated
