@@ -1,5 +1,5 @@
 /* =========================================================================
- * TradersUnit — site & Deriv API configuration
+ * TRMTraders — site & Deriv API configuration
  * -------------------------------------------------------------------------
  * To turn this into a fully registered Deriv third-party site (new API,
  * see https://developers.deriv.com/docs/intro/api-overview/):
@@ -15,19 +15,19 @@
  * =========================================================================
  */
 window.SITE_CONFIG = {
-    siteName: 'TradersUnit',
+    siteName: 'TRMTraders',
     tagline: 'Deriv trading workspace for disciplined execution',
-    domain: 'www.tradersunit.com',
+    domain: 'www.trmtraders.com',
 
     /* Your registered Deriv application id (new API) — sent as the
      * `Deriv-App-ID` header for authenticated trading. */
-    appId: '33Kfcrd5ytoiemPIb4wIj',
+    appId: '358sOGs1OSJ5om4BZFb3q',
 
     /* OAuth 2.0 (new API) — used when the user clicks "Connect with Deriv".
      * Register an OAuth2 app in the Deriv dashboard to get your client_id,
      * and add your redirect URI (your domain) to it.
      * See https://developers.deriv.com/docs/intro/oauth/ */
-    oauth2ClientId: '33Kfcrd5ytoiemPIb4wIj', // ← REQUIRED for OAuth sign-in, e.g. 'app12345'
+    oauth2ClientId: '358sOGs1OSJ5om4BZFb3q', // ← REQUIRED for OAuth sign-in, e.g. 'app12345'
     oauthRedirectUri: '', // ← leave empty to use the current site URL; must match the registered URI
     oauthScopes: 'trade',
     oauthAuthUrl: 'https://auth.deriv.com/oauth2/auth',
@@ -56,7 +56,7 @@ window.SITE_CONFIG = {
     accentSoft: '#8FB6FF',
     upColor: '#2BB673',
     downColor: '#FF444F',
-    faviconText: 'TU',
+    faviconText: 'TRM',
 
     /* Deriv API endpoints (new API — see https://developers.deriv.com/docs/intro/api-overview/). */
     publicWsEndpoint: 'wss://api.derivws.com/trading/v1/options/ws/public',
