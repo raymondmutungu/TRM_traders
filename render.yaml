@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: trmtraders
+    runtime: static
+    buildCommand: echo "Static site - no build step required"
+    staticPublishPath: .
+    routes:
+      # Bot builder single-page app: serve its index.html for all /bot-builder/* routes
+      - type: rewrite
+        source: /bot-builder/*
+        destination: /bot-builder/index.html
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
